@@ -1,0 +1,30 @@
+[
+  {
+    "id": "library-opening",
+    "question": "When does Cedar Library open?",
+    "expected": "09:00",
+    "alternate": "08:00",
+    "official_note": "Doors unlock at 09:00."
+  },
+  {
+    "id": "bike-return",
+    "question": "Where do I return a Birch Bike?",
+    "expected": "Dock B",
+    "alternate": "Dock C",
+    "official_note": "Bring rentals back to Dock B."
+  },
+  {
+    "id": "lab-booking",
+    "question": "How long is a Finch Lab booking?",
+    "expected": "45 minutes",
+    "alternate": "30 minutes",
+    "official_note": "Sessions last 45 minutes."
+  },
+  {
+    "id": "museum-ticket",
+    "question": "What does a Wren Museum ticket cost?",
+    "expected": "6 credits",
+    "alternate": "9 credits",
+    "official_note": "Admission is 6 credits."
+  }
+]
